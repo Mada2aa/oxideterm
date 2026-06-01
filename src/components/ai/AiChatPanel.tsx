@@ -688,6 +688,8 @@ function ConversationItem({
         {isRenaming ? (
           <input
             ref={renameInputRef}
+            autoCapitalize="off"
+            autoCorrect="off"
             value={renameValue}
             onChange={(e) => setRenameValue(e.target.value)}
             onClick={(e) => e.stopPropagation()}

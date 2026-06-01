@@ -76,6 +76,8 @@ export const KeyboardShortcutsModal = ({ open, onOpenChange }: KeyboardShortcuts
           <input
             ref={inputRef}
             type="text"
+            autoCapitalize="off"
+            autoCorrect="off"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder={t('shortcuts_modal.search_placeholder')}

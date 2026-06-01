@@ -311,6 +311,8 @@ const TaskInput = memo(({ onStart }: { onStart: (goal: string) => void }) => {
     <div className="flex flex-col gap-2">
       <textarea
         ref={textareaRef}
+        autoCapitalize="off"
+        autoCorrect="off"
         value={goal}
         onChange={(e) => setGoal(e.target.value)}
         onKeyDown={handleKeyDown}

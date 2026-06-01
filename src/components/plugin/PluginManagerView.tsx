@@ -830,6 +830,8 @@ export function PluginManagerView() {
                     <Download className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-theme-text-muted" />
                     <input
                       type="url"
+                      autoCapitalize="off"
+                      autoCorrect="off"
                       value={urlInput}
                       onChange={(e) => { setUrlInput(e.target.value); setUrlError(null); }}
                       onKeyDown={(e) => { if (e.key === 'Enter' && urlInput.trim() && !urlInstalling) void installFromUrl(); }}
@@ -858,6 +860,8 @@ export function PluginManagerView() {
                   </label>
                   <input
                     type="text"
+                    autoCapitalize="off"
+                    autoCorrect="off"
                     value={urlChecksumInput}
                     onChange={(e) => setUrlChecksumInput(e.target.value.trim())}
                     placeholder={t('plugin.url_checksum_placeholder')}
@@ -920,6 +924,8 @@ export function PluginManagerView() {
                       <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-theme-text-muted" />
                       <input
                         type="text"
+                        autoCapitalize="off"
+                        autoCorrect="off"
                         value={searchQuery}
                         onChange={(e) => setSearchQuery(e.target.value)}
                         placeholder={t('plugin.search_placeholder')}
@@ -1018,6 +1024,8 @@ export function PluginManagerView() {
                 </label>
                 <input
                   type="text"
+                  autoCapitalize="off"
+                  autoCorrect="off"
                   value={createId}
                   onChange={(e) => setCreateId(e.target.value.toLowerCase().replace(/[^a-z0-9-]/g, ''))}
                   placeholder="my-awesome-plugin"
@@ -1033,6 +1041,8 @@ export function PluginManagerView() {
                 </label>
                 <input
                   type="text"
+                  autoCapitalize="off"
+                  autoCorrect="off"
                   value={createName}
                   onChange={(e) => setCreateName(e.target.value)}
                   placeholder="My Awesome Plugin"

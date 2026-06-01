@@ -355,6 +355,8 @@ export function ChatInput({ onSend, onStop, isLoading, disabled, externalValue, 
 
         <textarea
           ref={textareaRef}
+          autoCapitalize="off"
+          autoCorrect="off"
           value={input}
           onChange={(e) => handleInputChange(e.target.value)}
           onKeyDown={handleKeyDown}

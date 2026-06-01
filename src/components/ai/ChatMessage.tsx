@@ -377,6 +377,8 @@ export const ChatMessage = memo(function ChatMessage({
           <div className="flex flex-col gap-1.5">
             <textarea
               ref={editTextareaRef}
+              autoCapitalize="off"
+              autoCorrect="off"
               value={editContent}
               onChange={(e) => setEditContent(e.target.value)}
               className="w-full bg-theme-bg/50 border border-theme-accent/40 rounded-md text-[13px] text-theme-text px-2 py-1.5 resize-none focus:outline-none focus:border-theme-accent/60 min-h-[60px]"

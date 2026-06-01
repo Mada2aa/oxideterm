@@ -320,6 +320,8 @@ export function Input({
   return (
     <input
       type={type}
+      autoCapitalize="off"
+      autoCorrect="off"
       value={value}
       defaultValue={defaultValue}
       placeholder={placeholder}

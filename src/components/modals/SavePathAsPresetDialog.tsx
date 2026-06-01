@@ -160,6 +160,8 @@ export const SavePathAsPresetDialog: React.FC<SavePathAsPresetDialogProps> = ({
             <label className="block text-sm text-theme-text-muted mb-1">{t('modals.save_preset.connection_name')}</label>
             <input
               type="text"
+              autoCapitalize="off"
+              autoCorrect="off"
               value={name}
               onChange={(e) => setName(e.target.value)}
               placeholder={t('modals.save_preset.name_placeholder')}

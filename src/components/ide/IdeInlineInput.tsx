@@ -143,6 +143,8 @@ export function IdeInlineInput({
       <input
         ref={inputRef}
         type="text"
+        autoCapitalize="off"
+        autoCorrect="off"
         value={value}
         onChange={handleChange}
         onKeyDown={handleKeyDown}

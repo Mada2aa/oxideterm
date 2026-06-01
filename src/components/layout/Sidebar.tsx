@@ -1016,6 +1016,8 @@ export const Sidebar = () => {
                   <Search className="absolute left-2 top-1/2 -translate-y-1/2 h-3 w-3 text-theme-text-muted pointer-events-none" />
                   <input
                     type="text"
+                    autoCapitalize="off"
+                    autoCorrect="off"
                     value={savedSearchQuery}
                     onChange={(e) => setSavedSearchQuery(e.target.value)}
                     placeholder={t('sessionManager.toolbar.search_placeholder')}

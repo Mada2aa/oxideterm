@@ -207,6 +207,8 @@ export function CodeEditorSearchBar({ view, isOpen, onClose }: CodeEditorSearchB
                     <input
                         ref={searchInputRef}
                         type="text"
+                        autoCapitalize="off"
+                        autoCorrect="off"
                         value={searchText}
                         onChange={(e) => setSearchText(e.target.value)}
                         placeholder={t('ide.find_placeholder')}
@@ -304,6 +306,8 @@ export function CodeEditorSearchBar({ view, isOpen, onClose }: CodeEditorSearchB
                         <input
                             ref={replaceInputRef}
                             type="text"
+                            autoCapitalize="off"
+                            autoCorrect="off"
                             value={replaceText}
                             onChange={(e) => setReplaceText(e.target.value)}
                             placeholder={t('ide.replace_placeholder')}

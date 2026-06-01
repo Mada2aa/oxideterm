@@ -406,6 +406,8 @@ export const FileList: React.FC<FileListProps> = ({
           {isPathEditable && pathInputValue !== undefined ? (
             <input
               type="text"
+              autoCapitalize="off"
+              autoCorrect="off"
               value={pathInputValue}
               onChange={(e) => onPathInputChange?.(e.target.value)}
               onKeyDown={(e) => {
@@ -525,6 +527,8 @@ export const FileList: React.FC<FileListProps> = ({
           <Search className="h-3 w-3 text-theme-text-muted" />
           <input
             type="text"
+            autoCapitalize="off"
+            autoCorrect="off"
             value={filter || ''}
             onChange={(e) => onFilterChange(e.target.value)}
             placeholder={t('fileManager.filterPlaceholder')}

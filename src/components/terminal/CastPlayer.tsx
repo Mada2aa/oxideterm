@@ -386,6 +386,8 @@ export const CastPlayer: React.FC<CastPlayerProps> = ({
             <Search className="h-3.5 w-3.5 text-theme-text-muted shrink-0" />
             <input
               type="text"
+              autoCapitalize="off"
+              autoCorrect="off"
               value={searchQuery}
               onChange={e => handleSearch(e.target.value)}
               className="flex-1 bg-theme-bg-hover/60 border border-theme-border/50 rounded px-2 py-1 text-sm text-theme-text placeholder-zinc-500 outline-none focus:border-theme-border-strong"

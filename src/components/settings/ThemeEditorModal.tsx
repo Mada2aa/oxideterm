@@ -220,6 +220,8 @@ const ColorSwatch = ({
         {editing ? (
           <input
             autoFocus
+            autoCapitalize="off"
+            autoCorrect="off"
             value={inputVal}
             onChange={(e) => setInputVal(e.target.value)}
             onBlur={commitInput}

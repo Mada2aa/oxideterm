@@ -500,6 +500,8 @@ export const AiInlinePanel: React.FC<AiInlinePanelProps> = ({
         <input
           ref={inputRef}
           type="text"
+          autoCapitalize="off"
+          autoCorrect="off"
           value={prompt}
           onChange={(e) => setPrompt(e.target.value)}
           placeholder={hasSelection 
